@@ -1,0 +1,59 @@
+app:
+  name: "Pub Tournament Manager"
+  version: "1.0.0"
+  config_file: "kattmann_config.json"
+
+colors:
+  background: "#f4f6f9"
+  card: "#ffffff"
+  primary: "#3498db"
+  success: "#2ecc71"
+  danger: "#e74c3c"
+  warning: "#f39c12"
+  text: "#2c3e50"
+  text_light: "#7f8c8d"
+
+fonts:
+  main: ["Segoe UI", 11]
+  bold: ["Segoe UI", 11, "bold"]
+  header: ["Segoe UI", 16, "bold"]
+  emoji: ["Segoe UI Emoji", 11]
+
+avatars:
+  - "🎲"
+  - "🦁"
+  - "💀"
+  - "👽"
+  - "🤖"
+  - "🤡"
+  - "🤠"
+  - "👺"
+  - "👻"
+  - "💩"
+  - "🦄"
+  - "🦖"
+  - "🍕"
+  - "🚀"
+  - "💎"
+  - "🐲"
+  - "🐳"
+  - "🎃"
+  - "💣"
+  - "⚡"
+  - "🎮"
+  - "🎱"
+  - "🎸"
+  - "🍄"
+  - "🍔"
+
+defaults:
+  start_lives: 3
+  max_table_size: 6
+  max_tables: 100
+  game_mode: "desc"
+  game_cols: 2
+  pres_cols: 2
+  pres_ratio: 0.35
+  scroll_speed_table: 2
+  scroll_speed_board: 2
+  scroll_speed_ticker: 2
